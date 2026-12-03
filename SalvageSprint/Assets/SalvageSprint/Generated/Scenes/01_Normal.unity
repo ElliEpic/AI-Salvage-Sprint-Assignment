@@ -633,7 +633,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: SalvageSprint.Runtime::SalvageSprint.PlayerDriver
   match: {fileID: 1031657893}
-  speed: 4.6
+  speed: 10
 --- !u!143 &331276079
 CharacterController:
   m_ObjectHideFlags: 0
